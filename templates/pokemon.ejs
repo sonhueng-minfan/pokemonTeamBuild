@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<title><%= name %></title>
+	<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+	<h1><%= name %> (#<%= id %>)</h1>
+	<img src="<%= image %>" alt="<%= name %>" width="200">
+
+	<p><strong>Types:</strong> <%= types %></p>
+	<p><strong>Height:</strong> <%= height %> m</p>
+	<p><strong>Weight:</strong> <%= weight %> kg</p>
+
+	<h2>Abilities</h2>
+	<ul><%- abilities %></ul>
+
+	<h2>Base Stats</h2>
+	<%- statsTable %>
+
+	<h2>Add to a Team</h2>
+	<%- addForm %>
+	<br><br>
+	<a href="/pokemon">Search another Pokémon</a>
+	<hr>
+	<a href="/">HOME</a>
+</body>
+
+</html>

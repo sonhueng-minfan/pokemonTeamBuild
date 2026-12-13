@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<title>Search Pokémon</title>
+	<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+	<h1>Search Pokémon</h1>
+	<form action="/pokemon/search" method="get">
+		<fieldset>
+			<legend>Find a Pokémon</legend>
+			<label for="name">Name or Number: </label>
+			<input type="text" id="name" name="name" placeholder="pikachu or 25" required>
+			<br><br>
+			<input type="submit" value="Search">
+		</fieldset>
+	</form>
+	<hr>
+	<a href="/">HOME</a>
+</body>
+
+</html>

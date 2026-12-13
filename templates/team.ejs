@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<title><%= teamName %></title>
+	<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+	<h1><%= teamName %></h1>
+	<p><strong>Trainer:</strong> <%= trainerName %></p>
+	<p><strong>Pokémon:</strong> <%= size %> / <%= maxTeamSize %></p>
+
+	<%- teamTable %>
+
+	<h2>Team Types</h2>
+	<ul><%- typeSummary %></ul>
+
+	<a href="/pokemon">Add more Pokémon</a>
+	<br><br>
+	<form action="/teams/<%= id %>/delete" method="post">
+		<input type="submit" value="Delete Team">
+	</form>
+	<br>
+	<a href="/teams">Back to My Teams</a>
+	<hr>
+	<a href="/">HOME</a>
+</body>
+
+</html>
