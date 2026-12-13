@@ -10,7 +10,7 @@ const mongoose = require("mongoose");
 const pokemon = require("./routes/pokemon");
 const teams = require("./routes/teams");
 const app = express();
-const portNumber = 5001;
+const portNumber = process.env.PORT || 5001;
 
 app.set("view engine", "ejs");
 app.set("views", path.resolve(__dirname, "templates"));
